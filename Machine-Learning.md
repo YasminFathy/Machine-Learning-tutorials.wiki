@@ -1,6 +1,7 @@
 **Machine Leanring (ML) tutorials**
 
 **What is Machine Learning (ML) ?**
+
 Machine Learning is a type of Artificial Intelligence (AI) which applies algorithms and data mining methods and approaches on a given dataset (e.g. weather data) to extract and infer infromation and actionable knowledge (e.g. what is the probability that the weather is going to rain in London tomorrow?). Machine learning algorithms also enable discovery and searching for patterns (e.g. locations with high humidity and low visibility). Machine learning applications include, but not limited to:
 
 * Forecasting/Prediction (e.g. weather forecasting, prediction of energy consumption)
